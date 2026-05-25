@@ -1,0 +1,43 @@
+# Clasp configuration (contains script ID)
+.clasp.json
+
+# Node modules
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Google Apps Script cache
+.clasp/
+dist/
+build/
+
+# Credentials (if stored locally)
+credentials.json
+token.json
+
+# Local config containing secrets
+config.gs
+
